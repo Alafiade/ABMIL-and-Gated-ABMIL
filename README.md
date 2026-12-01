@@ -4,7 +4,7 @@
 
 This project implements and compares standard Attention-Based Multiple Instance Learning (ABMIL) and Gated ABMIL using PyTorch and a simplified MNIST-based MIL dataset.
 
-The centra question is whether the increased expressiveness of the gated attention mechanism translates into improved bag-level classification accuracy.
+The central question is whether the increased expressiveness of the gated attention mechanism translates into improved bag-level classification accuracy.
 
 ## Dataset
 
